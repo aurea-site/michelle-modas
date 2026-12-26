@@ -162,3 +162,19 @@ input,select,textarea{background:#39232c!important;border-color:#a27480!importan
 .credit-installment-row:last-child{border-bottom:0}
 .credit-card-top small{display:block;overflow-wrap:anywhere;line-height:1.45}
 @media(max-width:650px){.credit-client-form,.credit-installment-fields{grid-template-columns:minmax(0,1fr)}.credit-installment-row{font-size:13px}}
+
+/* Operações do crediário */
+.mm-credit {overflow-wrap:anywhere;font-size:14px;line-height:1.45}
+.mm-credit small {color:#f3dadd;display:block;font-size:13px}
+.mm-credit [role=alert] {color:#ffdfb2}
+.mm-credit [role=status] {color:#cffad9}
+.mm-item {display:flex;flex-direction:column;gap:3px;padding:12px 0;border-bottom:1px solid #92616c}
+.mm-item:last-child {border:0}
+.mm-item strong {color:#ffc1cf}
+.mm-controls {display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.mm-controls button {margin:0;padding:10px 12px}
+.mm-terms {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:8px;margin:10px 0}
+.mm-terms label {margin:0;min-width:0}
+.mm-terms input,.mm-terms select {min-width:0;max-width:100%;margin-top:6px}
+.mm-credit form {display:block;padding:14px;background:#442a34;border-radius:12px}
+.mm-credit form label {color:#ffdae5}
